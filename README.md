@@ -27,10 +27,25 @@ I enjoy working with data, understanding patterns, solving problems and presenti
 ## 📂 Academic Projects
 
 ### 1. AASARE – Student Counselling Platform
-A team project involving student counselling functionalities, administrative modules and counsellor management.
+
+A collaborative academic project designed to support student counselling through a platform for students, counsellors and administrators.
+
+**My Contribution:**
+- Worked on the administrative module.
+- Developed functionalities to view registered counsellors, their schedules and counselees.
 
 ### 2. Comparing Pharmacokinetic Analysis of Analgesic Drugs
-An academic project involving comparative data analysis, data preparation and dashboard visualization using Python libraries.
+
+A collaborative academic project involving comparative analysis of pharmacokinetic properties of analgesic drugs, with data preparation and dashboard visualisation.
+
+**My Contribution:**
+- Contributed to data preparation and comparative analysis.
+- Worked with Python libraries, including Pandas and NumPy.
+- Contributed to dashboard development for visualising pharmacokinetic parameters.
+
+**Project Repository:** [View Project](https://github.com/Pragathishetty06/clinical_dashboard_pk_web)
+
+**Original Team Repository:** [View Original](https://github.com/sanjay-jois/clinical_dashboard_pk_web)
 
 ## 📜 Certifications
 - AI Literacy – IBM
